@@ -1061,10 +1061,10 @@ def render_dialer_html(mgr: dict, leads: list) -> str:
     <!-- STRICT TABOO REMINDER (EXPLICITLY REQUESTED BY USER) -->
     <div class="taboo-banner" role="note">
       <div class="taboo-main" id="tabooMainText">
-        🚫 ЗАПРЕЩЕНО говорить: <code>Who I’m talking with?</code> / <code>Who am I talking to?</code> / <code>quick call</code> / <code>Awesome!</code>
+        🚫 ЗАПРЕЩЕНО говорить: <code>Google</code> / <code>SMS</code> / <code>WhatsApp</code> / <code>free / no cost</code> / <code>all over the world</code> / <code>LLC / Inc.</code> / <code>Who I’m talking with?</code>
       </div>
       <div class="taboo-alt" id="tabooAltText">
-        ✅ Вместо этого: «Hi! Is [Owner / the owner] around, or is he out on a job site right now?» · На «Is this a solicitation?» НИКОГДА не отвечать «Yes»!
+        ✅ Говорим: <strong>text</strong> (не SMS/WhatsApp), <strong>website mockup</strong> (не project/demo), <strong>across the US</strong> · На «Is this a solicitation / offering services?» НИКОГДА не отвечать «Yes»!
       </div>
     </div>
 
@@ -1485,16 +1485,16 @@ def render_dialer_html(mgr: dict, leads: list) -> str:
       return {{
         // MODULE 1 · CALL #1 (UNIVERSAL SCRIPT FROM PLAYBOOK PDF)
         openerALine1: `“Hey ${{ownerName}}?”`,
-        openerABody: `“It’s ${{caller}} — I’m calling about ${{biz}}. I came across you guys on Google and put together a sample page built specifically to help you stand out online.”\n\n“Can I shoot the link over to this cell so you can take a look?”`,
-        openerAFull: `“Hey ${{ownerName}}?”\n[пауза до 'Yeah']\n“It’s ${{caller}} — I’m calling about ${{biz}}. I came across you guys on Google and put together a sample page built specifically to help you stand out online.”\n“Can I shoot the link over to this cell so you can take a look?”`,
+        openerABody: `“It’s ${{caller}}. I put together a quick website mockup for ${{biz}} — mind if I text it over to this number?”`,
+        openerAFull: `“Hey ${{ownerName}}?”\n[пауза до 'Yeah']\n“It’s ${{caller}}. I put together a quick website mockup for ${{biz}} — mind if I text it over to this number?”`,
 
         openerBLine1: `“Hey, is this ${{biz}}?”`,
-        openerBBody: `“Hi, it’s ${{caller}}. I came across you guys on Google and put together a sample page built specifically to help you stand out online.”\n\n“Can I shoot the link over to this number so you can take a look?”`,
-        openerBFull: `“Hey, is this ${{biz}}?”\n[пауза до 'Yeah']\n“Hi, it’s ${{caller}}. I came across you guys on Google and put together a sample page built specifically to help you stand out online.”\n“Can I shoot the link over to this number so you can take a look?”`,
+        openerBBody: `“Hi, it’s ${{caller}}. I put together a quick website mockup for ${{biz}} — mind if I text it over to this number?”`,
+        openerBFull: `“Hey, is this ${{biz}}?”\n[пауза до 'Yeah']\n“Hi, it’s ${{caller}}. I put together a quick website mockup for ${{biz}} — mind if I text it over to this number?”`,
 
-        selfIntroScript: `“Hi ${{lead.owner || 'Mike'}}, it’s ${{caller}} — I’m calling about ${{biz}}. I came across you guys on Google and put together a sample page built specifically to help you stand out online. Can I shoot the link over to this cell so you can take a look?”`,
+        selfIntroScript: `“Hi ${{lead.owner || 'Mike'}}, it’s ${{caller}}. I put together a quick website mockup for ${{biz}} — mind if I text it over to this number?”`,
 
-        waryScript: `“I build custom project pages for contractors — just wanted to show you what I put together for you guys, no pressure.”`,
+        waryScript: `“I build custom websites for contractors across the US — already put together a quick mockup for ${{biz}}, just wanted to text it over so you can see it.”`,
 
         // STEP 3: CLOSING PHRASES (EXACTLY FROM USER SCREENSHOT)
         closeSameMain: `“Got it, sending that right now — it’ll come from this same number.\nTake a look whenever you have a minute, and I'll give you a quick ring tomorrow to see what you think. Works for you?”`,
@@ -1568,14 +1568,26 @@ ${{OUTGOING_PRETTY}}`,
         // 7 CALL #1 OBJECTIONS (VERBATIM FROM PLAYBOOK PDF, PAGES 1–2)
         objections: [
           {{
-            qRu: "1. «Вы мне что-то продаёте?» — “Are you trying to sell me something?”",
-            qEn: "1. “Are you trying to sell me something?”",
-            en: `“No, I’m not calling to sell you anything. I already put together a sample page for ${{biz}} and just wanted to send it over for you to check out. Should I email it, or is this number good for texts?”`,
-            noteRu: "Мягко снимаем защиту и возвращаем к выбору канала: Email или SMS."
+            qRu: "1. «Мне не интересно / Всё есть» — “I’m all set / Not interested / I don’t need it”",
+            qEn: "1. “I’m all set / Not interested / I don’t need it”",
+            en: `“Totally fair — it’s already made for ${{biz}} anyway. Mind if I just text it over so you have it?”`,
+            noteRu: "Максимум 1 мягкий возврат без спора и без слов про деньги/бесплатность. Если снова «нет» — сразу вежливо прощаемся!"
           }},
           {{
-            qRu: "2. Нет на месте / Занят / Офисный номер (Секретарь или владелец)",
-            qEn: "2. Not available / Busy / Office line (Gatekeeper or Owner)",
+            qRu: "2. «Вам нужен расчёт/замер?» — “Do you need an estimate / a quote?”",
+            qEn: "2. “Do you need an estimate / a quote?”",
+            en: `“No, not a quote — I actually put together a quick website mockup for ${{biz}} and just wanted to text it over. Is this a cell?”`,
+            noteRu: "Честная разрядка — произносим ТОЛЬКО если клиент сам спросил про замер/заказ."
+          }},
+          {{
+            qRu: "3. «Вы продаёте / предлагаете услуги?» — “Are you trying to sell me / offering services?”",
+            qEn: "3. “Are you trying to sell me / offering services?”",
+            en: `“No, I’m not calling to sell you anything. I already put together a quick website mockup for ${{biz}} and just wanted to send it over for you to see. Should I email it, or is this number good for texts?”`,
+            noteRu: "НИКОГДА не отвечать «Yes» на «Are you offering services?»! Мягко возвращаем к выбору канала: Email или text."
+          }},
+          {{
+            qRu: "4. Нет на месте / Занят / Офисный номер (Секретарь или владелец)",
+            qEn: "4. Not available / Busy / Office line (Gatekeeper or Owner)",
             isSplit: true,
             leftTitleRu: "Если секретарь (Gatekeeper)",
             leftTitleEn: "If Gatekeeper / Receptionist",
@@ -1586,38 +1598,38 @@ ${{OUTGOING_PRETTY}}`,
             noteRu: "Секретарю — спокойно забираем email; занятому владельцу — предлагаем выбор между email и SMS."
           }},
           {{
-            qRu: "3. «Продиктуйте сайт / Что за ссылка?» — “What’s the website / link?”",
-            qEn: "3. “What’s the website / link?”",
+            qRu: "5. «Продиктуйте сайт / Что за ссылка?» — “What’s the website / link?”",
+            qEn: "5. “What’s the website / link?”",
             en: `“It’s ${{shortDomain}} — spelled Z-O-N-U-S dot C-O (Zebra, Ocean, November, Uniform, Sierra). I’m calling right from this number (${{OUTGOING_PRETTY}}), so if it’s easier, I can just text it over to you. Is this a good number for texts?”`,
             noteRu: "Диктуем домен zonus.co по буквам (при необходимости) и предлагаем сразу скинуть ссылку по SMS с этого номера."
           }},
           {{
-            qRu: "4. «Откуда мой номер?» / «Вы местные?» — “Where did you get my number? / Are you local?”",
-            qEn: "4. “Where did you get my number? / Are you local?”",
-            en: `“I found your number right on your public Google listing. To be upfront, I’m not local to ${{city}} — I work remotely with contractors across the country. I already put together a quick sample page for ${{biz}} — should I send the link to your email, or is this number good for texts?”`,
-            noteRu: "Честно и открыто: номер из открытой карточки Google, работаем удалённо с подрядчиками по всей стране."
+            qRu: "6. «Из какого вы города? / Вы местные?» — “What city are you in? / Are you local?”",
+            qEn: "6. “What city are you in? / Are you local?”",
+            en: `“I found your number on your public business listing. To be upfront, I’m not local to ${{city}} — I work remotely with contractors across the US. I already put together a quick website mockup for ${{biz}} — should I email it over, or is this number good for texts?”`,
+            noteRu: "НИКОГДА не говорить «all over the world»! Только «remotely with contractors across the US»."
           }},
           {{
-            qRu: "5. «В чём подвох?» / «Сколько это стоит?» — “What’s the catch? / How much is it?”",
-            qEn: "5. “What’s the catch? / How much is it?”",
+            qRu: "7. «В чём подвох?» / «Сколько это стоит?» — “What’s the catch? / How much is it?”",
+            qEn: "7. “What’s the catch? / How much is it?”",
             en: `“No catch at all — it’s just way easier for me to show you an actual sample than to pitch you over the phone. Checking it out doesn’t cost you anything. If you like it and want it live, it’s just a flat one-time fee of $2,500 with no monthly contracts. Should I email the link over, or is this number good for texts?”`,
             noteRu: "Просмотр бесплатный; если понравится и захочет запустить — разово $2,500 без ежемесячных контрактов."
           }},
           {{
-            qRu: "6. «Нам хватает работы / Только сарафанное радио» — “We’re busy / Word of mouth only”",
-            qEn: "6. “We’re busy / Word of mouth only”",
+            qRu: "8. «Нам хватает работы / Только сарафанное радио» — “We’re busy / Word of mouth only”",
+            qEn: "8. “We’re busy / Word of mouth only”",
             en: `“Fair enough, word of mouth is always the best kind of business. I had a quick idea for a simple one-page site so people searching your name after a referral have somewhere solid to land. Mind if I send over a quick visual for you to glance at?”`,
             noteRu: "Поддерживаем сарафан и объясняем: когда ищут по рекомендации в Google, им нужна аккуратная страница."
           }},
           {{
-            qRu: "7. «Нужно посоветоваться с партнёром» — “I need to talk to my partner”",
-            qEn: "7. “I need to talk to my partner”",
+            qRu: "9. «Нужно посоветоваться с партнёром» — “I need to talk to my partner”",
+            qEn: "9. “I need to talk to my partner”",
             en: `“Of course — what’s the best email to send it to? Or if you’re on a cell and texting is easier, let me know.”\n\n➜ [ПОСЛЕ ТОГО КАК ПРОДИКТУЕТ КОНТАКТ / AFTER GETTING CONTACT]:\n“Got it, sending it over now. I’ll give you guys a couple of days to look it over with your partner and check back in later this week to see what you think.”`,
             noteRu: "Спокойно берём email или сотовый и даём пару дней посмотреть вместе с партнёром."
           }},
           {{
-            qRu: "8. «Из какой вы компании?» — “What company are you with?”",
-            qEn: "8. “What company are you with?”",
+            qRu: "10. «Из какой вы компании?» — “What company are you with?”",
+            qEn: "10. “What company are you with?”",
             en: `“I’m with Zonus — spelled Z-O-N-U-S, zonus.co. We build custom websites for ${{isAsphalt ? "asphalt paving and sealcoating contractors" : "water treatment and filtration companies"}} across the US. I already put together a sample page for ${{biz}} — should I email the link over, or is this number good for texts?”`,
             noteRu: "Уверенно называем нашу компанию: Zonus (zonus.co, по буквам Z-O-N-U-S) и мягко возвращаемся к отправке ссылки."
           }},
@@ -1971,11 +1983,11 @@ ${{OUTGOING_PRETTY}}`,
       document.getElementById("btnNext").textContent = isEn ? "Skip →" : "Пропустить →";
       document.getElementById("histDialogTitle").textContent = isEn ? "📜 Call Log" : "📜 Журнал звонков";
       document.getElementById("tabooMainText").innerHTML = isEn
-        ? '🚫 NEVER say: <code>Who I’m talking with?</code> / <code>Who am I talking to?</code> / <code>quick call</code> / <code>Awesome!</code>'
-        : '🚫 ЗАПРЕЩЕНО говорить: <code>Who I’m talking with?</code> / <code>Who am I talking to?</code> / <code>quick call</code> / <code>Awesome!</code>';
+        ? '🚫 NEVER say: <code>Google</code> / <code>SMS</code> / <code>WhatsApp</code> / <code>free / no cost</code> / <code>all over the world</code> / <code>LLC / Inc.</code> / <code>Who I’m talking with?</code>'
+        : '🚫 ЗАПРЕЩЕНО говорить: <code>Google</code> / <code>SMS</code> / <code>WhatsApp</code> / <code>free / no cost</code> / <code>all over the world</code> / <code>LLC / Inc.</code> / <code>Who I’m talking with?</code>';
       document.getElementById("tabooAltText").textContent = isEn
-        ? '✅ Say instead: “Hey [Name]?” or “Hey, is this [Company]?” · Never answer “Yes” to “Are you trying to sell me something?”'
-        : '✅ Вместо этого: «Hey [Name]?» или «Hey, is this [Company]?» · На «Are you trying to sell me something?» отвечаем: «No, I’m not calling to sell you anything.»';
+        ? '✅ Say instead: “text” (not SMS/WhatsApp), “website mockup” (not project/demo), “across the US” · Never answer “Yes” to “offering services / solicitation?”'
+        : '✅ Говорим: «text» (не SMS/WhatsApp), «website mockup» (не project/demo), «across the US» · На «offering services / solicitation?» НИКОГДА не отвечать «Yes»!';
 
       document.querySelectorAll(".outcome-btn .ob-label, .outcome-btn .ob-sub").forEach((el) => {{
         el.textContent = isEn ? el.dataset.en : el.dataset.ru;
