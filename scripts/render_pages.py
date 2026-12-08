@@ -1547,6 +1547,10 @@ SHARED_JS = r"""
       uv_sterilization:       { small: [950, 1550],  std: [1250, 1950], large: [1650, 2600], comm: [2800, 5200] },
       salt_delivery:          { small: [120, 240],   std: [180, 340],   large: [260, 480],   comm: [480, 950] },
       water_testing:          { small: [95, 195],    std: [125, 245],   large: [175, 320],   comm: [290, 550] },
+      well_pumps:             { small: [850, 1650],  std: [1250, 2400], large: [1850, 3400], comm: [3200, 6200] },
+      arsenic_pfas:           { small: [1950, 3100], std: [2650, 4200], large: [3500, 5400], comm: [5600, 10200] },
+      water_refill_store:     { small: [35, 75],     std: [65, 130],    large: [110, 220],   comm: [240, 520] },
+      water_heater_plumbing:  { small: [1100, 1850], std: [1550, 2550], large: [2200, 3600], comm: [3800, 6900] },
     };
     const condMult = { city: 1.0, well_std: 1.15, well_iron: 1.28 };
 
@@ -1819,6 +1823,14 @@ def render_contractor_page(lead: Dict[str, Any], css_v: str, js_v: str, is_ru: b
             calc_service_opts.append(("salt_delivery", "Доставка соли / сервис" if is_ru else "Salt Delivery & Routine Service"))
         elif sk == "water_testing":
             calc_service_opts.append(("water_testing", "Анализ и диагностика воды" if is_ru else "In-Home Water Quality Testing"))
+        elif sk == "well_pumps":
+            calc_service_opts.append(("well_pumps", "Скважинный насос / гидробак" if is_ru else "Well Pump & Pressure Tank"))
+        elif sk == "arsenic_pfas":
+            calc_service_opts.append(("arsenic_pfas", "Удаление мышьяка / PFAS" if is_ru else "Arsenic, Lead & PFAS Filtration"))
+        elif sk == "water_refill_store":
+            calc_service_opts.append(("water_refill_store", "Розлив RO / щелочной воды" if is_ru else "Purified & Alkaline Water Refills"))
+        elif sk == "water_heater_plumbing":
+            calc_service_opts.append(("water_heater_plumbing", "Водонагреватель / ремонт труб" if is_ru else "Water Heater & Line Repair"))
 
     seen_c = set()
     dedup_opts = []
@@ -1964,7 +1976,7 @@ def render_contractor_page(lead: Dict[str, Any], css_v: str, js_v: str, is_ru: b
         online_est_html = (
             '<div class="receipt-online-badge">'
             '<span class="p-trust-dot" aria-hidden="true"></span>'
-            f'<span>{"Доступен предварительный онлайн-расчёт — позвоните или отправьте размеры участка." if is_ru else "Online & quick remote estimates available — call to share dimensions."}</span>'
+            f'<span>{"Доступен предварительный онлайн-расчёт — позвоните или опишите вашу систему воды." if is_ru else "Online & quick remote estimates available — call to share your water setup."}</span>'
             '</div>'
         )
 

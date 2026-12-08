@@ -54,6 +54,10 @@ def main():
         has_uv = "uv_sterilization" in svcs
         has_salt = "salt_delivery" in svcs
         has_test = "water_testing" in svcs
+        has_pumps = "well_pumps" in svcs
+        has_arsenic = "arsenic_pfas" in svcs
+        has_refill = "water_refill_store" in svcs
+        has_heater = "water_heater_plumbing" in svcs
         has_eq = bool(lead.get("equipment"))
         has_photos = any(bool(r.get("photos")) for r in (lead.get("reviews") or []))
 
@@ -88,6 +92,14 @@ def main():
                     failures.append(f"[{slug}/{lang}] Calculator offers salt_delivery without service")
                 if val == "water_testing" and not has_test:
                     failures.append(f"[{slug}/{lang}] Calculator offers water_testing without service")
+                if val == "well_pumps" and not has_pumps:
+                    failures.append(f"[{slug}/{lang}] Calculator offers well_pumps without service")
+                if val == "arsenic_pfas" and not has_arsenic:
+                    failures.append(f"[{slug}/{lang}] Calculator offers arsenic_pfas without service")
+                if val == "water_refill_store" and not has_refill:
+                    failures.append(f"[{slug}/{lang}] Calculator offers water_refill_store without service")
+                if val == "water_heater_plumbing" and not has_heater:
+                    failures.append(f"[{slug}/{lang}] Calculator offers water_heater_plumbing without service")
             if not calc_svc_vals:
                 failures.append(f"[{slug}/{lang}] Calculator has 0 service buttons")
 

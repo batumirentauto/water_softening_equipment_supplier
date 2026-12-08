@@ -65,11 +65,11 @@ OUTCOME_LABELS = {
 }
 
 MANAGER_LABELS = {
-    "pavel": "Павел (Water Softening • 17 лидов)",
+    "pavel": "Павел (Water Softening • 16 лидов)",
 }
 
 CANDIDATE_ASSIGNED_COUNTS = {
-    "pavel": 17,
+    "pavel": 16,
 }
 
 SAFE_SLUG_RE = re.compile(r"^[a-z0-9][a-z0-9\-]{0,80}$")
@@ -769,7 +769,7 @@ async def handle_api_radar_post(request: web.Request) -> web.Response:
 
     device = "📱 Mobile" if any(k in ua for k in ("iPhone", "Android", "Mobile")) else "💻 Desktop"
     tg_text = (
-        f"👀 <b>Visitor Radar (Asphalt): открыли витрину!</b>\n\n"
+        f"👀 <b>Visitor Radar (Water): открыли витрину!</b>\n\n"
         f"🔗 <b>Страница:</b> https://zonus.co/{html.escape(slug)}\n"
         f"📟 <b>Устройство:</b> {device} ({html.escape(event['screen'])})"
     )
