@@ -216,6 +216,16 @@ def render_dialer_html(mgr: dict, leads: list) -> str:
       border-color: rgba(245, 158, 11, 0.45);
       color: #fcd34d;
     }}
+    .badge-niche-water {{
+      background: rgba(14, 165, 233, 0.16);
+      border-color: rgba(56, 189, 248, 0.45);
+      color: #7dd3fc;
+    }}
+    .badge-niche-asphalt {{
+      background: rgba(249, 115, 22, 0.18);
+      border-color: rgba(251, 146, 60, 0.5);
+      color: #fdba74;
+    }}
     .mini-copy-btn {{
       background: #065f46;
       border: 1px solid #10b981;
@@ -1062,6 +1072,7 @@ def render_dialer_html(mgr: dict, leads: list) -> str:
             <span id="bState" class="badge">FL</span>
             <span id="bRating" class="badge badge-rating">★ 5.0 (20)</span>
             <span id="bOwner" class="badge badge-owner" style="display:none;">👤 Owner</span>
+            <span id="bNiche" class="badge" style="display:none;">💧 Water</span>
             <span id="bLeadType" class="badge" style="display:none;">🆕 Новый</span>
             <span id="bWeb" class="badge badge-web">Broken site</span>
           </div>
@@ -1463,6 +1474,7 @@ def render_dialer_html(mgr: dict, leads: list) -> str:
       const city = lead.city || lead.state;
       const url = lead.zonusUrl;
       const shortDomain = "zonus.co/" + lead.slug;
+      const isAsphalt = lead.niche === "asphalt";
 
       return {{
         // MODULE 1 · CALL #1 (UNIVERSAL SCRIPT FROM PLAYBOOK PDF)
@@ -1505,8 +1517,19 @@ Best regards,
 ${{caller}} | Zonus
 ${{OUTGOING_PRETTY}}`,
 
-        call2En:
-`1) [VERIFICATION]:
+        call2En: isAsphalt
+          ? `1) [VERIFICATION]:
+“Morning ${{ownerOrComp}}, ${{caller}} checking back. Did you get a chance to open that sample page link? Did we get all your asphalt & sealcoating services and phone number right, or is there anything we should tweak?”
+
+2) [EQUIPMENT & CREW PHOTOS HOOK]:
+“By the way, you can just text over photos of your sealcoat trucks, crack-fillers, pavers, rollers, or finished driveways directly to ${{OUTGOING_PRETTY}}. We’ll plug them right onto your site so homeowners and commercial property managers see your real rigs and crew.”
+
+3) [TURNKEY $2,500 OFFER]:
+“If you like it and want it live, it’s just a flat one-time fee of $2,500 with no monthly contracts — we connect your official dot-com domain, set up Google indexing, and fast mobile hosting. In asphalt paving and commercial sealcoating, one single driveway or parking lot job brings in $3,500 to $15,000+, so it pays for itself on the first call. Want us to get that set up for you?”
+
+4) [50/50 SPLIT DOWNSELL]:
+“Understood. If $2,500 all at once is tight, we can split it: $1,250 today to launch under your official domain within 24 hours, and the second $1,250 in 30 days. Fair enough?”`
+          : `1) [VERIFICATION]:
 “Morning ${{ownerOrComp}}, ${{caller}} checking back. Did you get a chance to open that sample page link? Did we get all your water softening, filtration, and RO services and phone number right, or is there anything we should tweak?”
 
 2) [INSTALLATIONS & EQUIPMENT PHOTOS HOOK]:
@@ -1577,7 +1600,7 @@ ${{OUTGOING_PRETTY}}`,
           {{
             qRu: "8. «Из какой вы компании?» — “What company are you with?”",
             qEn: "8. “What company are you with?”",
-            en: `“I’m with Zonus — spelled Z-O-N-U-S, zonus.co. We build custom websites for water treatment and filtration companies across the US. I already put together a sample page for ${{biz}} — should I email the link over, or is this number good for texts?”`,
+            en: `“I’m with Zonus — spelled Z-O-N-U-S, zonus.co. We build custom websites for ${{isAsphalt ? "asphalt paving and sealcoating contractors" : "water treatment and filtration companies"}} across the US. I already put together a sample page for ${{biz}} — should I email the link over, or is this number good for texts?”`,
             noteRu: "Уверенно называем нашу компанию: Zonus (zonus.co, по буквам Z-O-N-U-S) и мягко возвращаемся к отправке ссылки."
           }},
         ]
@@ -1684,7 +1707,8 @@ ${{OUTGOING_PRETTY}}`,
         const opts = arr.map(({{ l, idx }}) => {{
           const rec = loggedCalls[l.phoneE164];
           const mark = rec ? (icons[rec.status] || "•") + " " : (l.leadType === "retry" ? "🔁 " : "🆕 ");
-          return `<option value="${{idx}}" ${{idx === currentIdx ? "selected" : ""}}>${{mark}}#${{idx + 1}} ${{l.company}} (${{l.state}} · ${{l.timezone}})</option>`;
+          const nicheIcon = l.niche === "asphalt" ? "🛣️ " : "💧 ";
+          return `<option value="${{idx}}" ${{idx === currentIdx ? "selected" : ""}}>${{mark}}${{nicheIcon}}#${{idx + 1}} ${{l.company}} (${{l.state}} · ${{l.timezone}})</option>`;
         }}).join("");
         htmlParts.push(`<optgroup label="${{grpLabel}}">${{opts}}</optgroup>`);
       }}
@@ -1983,15 +2007,28 @@ ${{OUTGOING_PRETTY}}`,
         ownerEl.style.display = "none";
       }}
 
+      const nicheEl = document.getElementById("bNiche");
+      if (nicheEl) {{
+        nicheEl.style.display = "inline-flex";
+        if (lead.niche === "asphalt") {{
+          nicheEl.className = "badge badge-niche-asphalt";
+          nicheEl.textContent = isEn ? "🛣️ Asphalt & Sealcoating" : "🛣️ Асфальт и силкоатинг";
+        }} else {{
+          nicheEl.className = "badge badge-niche-water";
+          nicheEl.textContent = isEn ? "💧 Water Softening" : "💧 Очистка воды";
+        }}
+      }}
+
       const ltEl = document.getElementById("bLeadType");
       if (ltEl && lead.leadType) {{
         ltEl.style.display = "inline-flex";
         if (lead.leadType === "retry") {{
           ltEl.className = "badge badge-retry";
-          const prevLbl = lead.prevStatus === "NO_ANSWER"
-            ? (isEn ? "No Answer" : "Не дозвонились")
-            : (isEn ? "Voicemail" : "Автоответчик");
-          ltEl.textContent = (isEn ? "🔁 Retry · " : "🔁 Повтор · ") + prevLbl;
+          let prevLbl = isEn ? "Voicemail" : "Автоответчик";
+          if (lead.prevStatus === "NO_ANSWER") prevLbl = isEn ? "No Answer" : "Не дозвонились";
+          else if (lead.prevStatus === "CALLBACK") prevLbl = isEn ? "Callback" : "Перезвонить";
+          const noteSuffix = lead.prevNote ? ` (${{lead.prevNote}})` : "";
+          ltEl.textContent = (isEn ? "🔁 Retry · " : "🔁 Повтор · ") + prevLbl + noteSuffix;
         }} else {{
           ltEl.className = "badge badge-new";
           ltEl.textContent = isEn ? "🆕 Fresh Lead" : "🆕 Новый контакт";
