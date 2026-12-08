@@ -226,6 +226,11 @@ def render_dialer_html(mgr: dict, leads: list) -> str:
       border-color: rgba(251, 146, 60, 0.5);
       color: #fdba74;
     }}
+    .badge-niche-well {{
+      background: rgba(16, 185, 129, 0.16);
+      border-color: rgba(52, 211, 153, 0.45);
+      color: #6ee7b7;
+    }}
     .mini-copy-btn {{
       background: #065f46;
       border: 1px solid #10b981;
@@ -1475,6 +1480,7 @@ def render_dialer_html(mgr: dict, leads: list) -> str:
       const url = lead.zonusUrl;
       const shortDomain = "zonus.co/" + lead.slug;
       const isAsphalt = lead.niche === "asphalt";
+      const isWell = lead.niche === "well";
 
       return {{
         // MODULE 1 · CALL #1 (UNIVERSAL SCRIPT FROM PLAYBOOK PDF)
@@ -1517,7 +1523,19 @@ Best regards,
 ${{caller}} | Zonus
 ${{OUTGOING_PRETTY}}`,
 
-        call2En: isAsphalt
+        call2En: isWell
+          ? `1) [VERIFICATION]:
+“Morning ${{ownerOrComp}}, ${{caller}} checking back. Did you get a chance to open that sample page link? Did we get all your water well drilling, pump service, and phone number right, or is there anything we should tweak?”
+
+2) [RIGS & PUMP TRUCK PHOTOS HOOK]:
+“By the way, you can just text over photos of your drilling rigs, pump service trucks, pressure tank installs, or wellhead work directly to ${{OUTGOING_PRETTY}}. We’ll plug them right onto your site so homeowners and farm owners see your real crew and rigs.”
+
+3) [TURNKEY $2,500 OFFER]:
+“If you like it and want it live, it’s just a flat one-time fee of $2,500 with no monthly contracts — we connect your official dot-com domain, set up Google indexing, and fast mobile hosting. In well drilling and submersible pump replacement, one single job brings in $3,500 to $18,000+, so it pays for itself on the first call. Want us to get that set up for you?”
+
+4) [50/50 SPLIT DOWNSELL]:
+“Understood. If $2,500 all at once is tight, we can split it: $1,250 today to launch under your official domain within 24 hours, and the second $1,250 in 30 days. Fair enough?”`
+          : isAsphalt
           ? `1) [VERIFICATION]:
 “Morning ${{ownerOrComp}}, ${{caller}} checking back. Did you get a chance to open that sample page link? Did we get all your asphalt & sealcoating services and phone number right, or is there anything we should tweak?”
 
@@ -1707,7 +1725,7 @@ ${{OUTGOING_PRETTY}}`,
         const opts = arr.map(({{ l, idx }}) => {{
           const rec = loggedCalls[l.phoneE164];
           const mark = rec ? (icons[rec.status] || "•") + " " : (l.leadType === "retry" ? "🔁 " : "🆕 ");
-          const nicheIcon = l.niche === "asphalt" ? "🛣️ " : "💧 ";
+          const nicheIcon = l.niche === "asphalt" ? "🛣️ " : (l.niche === "well" ? "🛠️ " : "💧 ");
           return `<option value="${{idx}}" ${{idx === currentIdx ? "selected" : ""}}>${{mark}}${{nicheIcon}}#${{idx + 1}} ${{l.company}} (${{l.state}} · ${{l.timezone}})</option>`;
         }}).join("");
         htmlParts.push(`<optgroup label="${{grpLabel}}">${{opts}}</optgroup>`);
@@ -2013,6 +2031,9 @@ ${{OUTGOING_PRETTY}}`,
         if (lead.niche === "asphalt") {{
           nicheEl.className = "badge badge-niche-asphalt";
           nicheEl.textContent = isEn ? "🛣️ Asphalt & Sealcoating" : "🛣️ Асфальт и силкоатинг";
+        }} else if (lead.niche === "well") {{
+          nicheEl.className = "badge badge-niche-well";
+          nicheEl.textContent = isEn ? "🛠️ Well Drilling & Pumps" : "🛠️ Бурение и насосы";
         }} else {{
           nicheEl.className = "badge badge-niche-water";
           nicheEl.textContent = isEn ? "💧 Water Softening" : "💧 Очистка воды";

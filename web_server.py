@@ -65,11 +65,11 @@ OUTCOME_LABELS = {
 }
 
 MANAGER_LABELS = {
-    "pavel": "Павел (Water Softening • 16 лидов)",
+    "pavel": "Павел (Multi-Niche • 50 лидов)",
 }
 
 CANDIDATE_ASSIGNED_COUNTS = {
-    "pavel": 16,
+    "pavel": 50,
 }
 
 SAFE_SLUG_RE = re.compile(r"^[a-z0-9][a-z0-9\-]{0,80}$")
