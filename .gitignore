@@ -1,0 +1,31 @@
+# Local data & exports
+data/
+*.db
+*.db-shm
+*.db-wal
+*.log
+
+# Virtual environments
+.venv
+.venv/
+venv/
+env/
+
+# Browser session / auth profile
+chrome_profile/
+
+# Environment variables & secrets
+.env
+.env.*
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+
+# OS & editor files
+.DS_Store
+.vscode/
+.idea/

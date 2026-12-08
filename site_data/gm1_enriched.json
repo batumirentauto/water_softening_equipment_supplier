@@ -1,0 +1,1817 @@
+[
+  {
+    "company_id": null,
+    "slug": "lupin-inc-water-solutions",
+    "name": "Lupin Inc. Water solutions",
+    "city": "Fairbanks",
+    "state": "AK",
+    "maps_url": "https://www.google.com/maps/place/Lupin+Inc.+Water+solutions/data=!4m7!3m6!1s0x51324542517ac03b:0x994ab3d339d23fe8!8m2!3d62.420288!4d-144.0834447!16s%2Fg%2F11f00j22ck!19sChIJO8B6UUJFMlER6D_SOdOzSpk?authuser=0&hl=en&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+    "gm1_auth": true,
+    "enriched_at": "2026-12-08T12:53:01.432992+00:00",
+    "elapsed_sec": 3.7,
+    "primary_category": "Water softening equipment supplier",
+    "address": "",
+    "service_area": "",
+    "website": "",
+    "profiles": {},
+    "hours": {
+      "schedule": {
+        "Tuesday": "8 am–7 pm"
+      },
+      "raw": "",
+      "is_24_7": false,
+      "weekend_hours": false
+    },
+    "about": {
+      "owner_description": "",
+      "attributes": {}
+    },
+    "qa": [],
+    "updates": [],
+    "review_topics": [],
+    "reviews_deep_count": 0,
+    "reviews_deep": [],
+    "error": null,
+    "signals": {
+      "property_protection": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "family_owned": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "veteran_owned": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "payment_transparency": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "warranty_licensing": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "emergency_fast": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "photo_online_estimates": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "commercial_hoa": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "insurance_help": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "owner_voice": {
+        "enabled": false,
+        "has_owner_description": false,
+        "owner_responses_count": 0,
+        "sample_responses": []
+      },
+      "meta": {
+        "established_year": null,
+        "years_in_business": null,
+        "payments_accepted": [],
+        "is_24_7": false,
+        "weekend_hours": false,
+        "has_social_profiles": false
+      }
+    }
+  },
+  {
+    "company_id": null,
+    "slug": "spring-meadows-water-treatment-llc-roc331376",
+    "name": "Spring Meadows Water Treatment LLC ROC331376",
+    "city": "Mesa",
+    "state": "AZ",
+    "maps_url": "https://www.google.com/maps/place/Spring+Meadows+Water+Treatment+LLC+ROC331376/data=!4m7!3m6!1s0x872baf68194054fd:0x958761ef6115eac4!8m2!3d33.4363185!4d-111.843209!16s%2Fg%2F11h057xsb0!19sChIJ_VRAGWivK4cRxOoVYe9hh5U?authuser=0&hl=en&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+    "gm1_auth": true,
+    "enriched_at": "2026-12-08T12:53:06.441055+00:00",
+    "elapsed_sec": 3.7,
+    "primary_category": "Water treatment supplier",
+    "address": "",
+    "service_area": "",
+    "website": "",
+    "profiles": {},
+    "hours": {
+      "schedule": {
+        "Tuesday": "7 am–6 pm"
+      },
+      "raw": "",
+      "is_24_7": false,
+      "weekend_hours": false
+    },
+    "about": {
+      "owner_description": "",
+      "attributes": {}
+    },
+    "qa": [],
+    "updates": [],
+    "review_topics": [],
+    "reviews_deep_count": 0,
+    "reviews_deep": [],
+    "error": null,
+    "signals": {
+      "property_protection": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "family_owned": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "veteran_owned": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "payment_transparency": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "warranty_licensing": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "emergency_fast": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "photo_online_estimates": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "commercial_hoa": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "insurance_help": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "owner_voice": {
+        "enabled": false,
+        "has_owner_description": false,
+        "owner_responses_count": 0,
+        "sample_responses": []
+      },
+      "meta": {
+        "established_year": null,
+        "years_in_business": null,
+        "payments_accepted": [],
+        "is_24_7": false,
+        "weekend_hours": false,
+        "has_social_profiles": false
+      }
+    }
+  },
+  {
+    "company_id": null,
+    "slug": "pursanova-water",
+    "name": "Pursanova Water",
+    "city": "Glendale",
+    "state": "AZ",
+    "maps_url": "https://www.google.com/maps/place/Pursanova+Water/data=!4m7!3m6!1s0x872b41a99227b763:0x33060f8ebb289b03!8m2!3d33.5442332!4d-112.2459928!16s%2Fg%2F11r_3yd7b1!19sChIJY7cnkqlBK4cRA5sou44PBjM?authuser=0&hl=en&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+    "gm1_auth": true,
+    "enriched_at": "2026-12-08T12:53:12.243488+00:00",
+    "elapsed_sec": 4.6,
+    "primary_category": "Water filter supplier",
+    "address": "7414 N 86th Ln, Glendale, AZ 85305, United States",
+    "service_area": "",
+    "website": "",
+    "profiles": {},
+    "hours": {
+      "schedule": {
+        "Tuesday": "9 am–4 pm"
+      },
+      "raw": "",
+      "is_24_7": false,
+      "weekend_hours": false
+    },
+    "about": {
+      "owner_description": "",
+      "attributes": {
+        "Accessibility": [
+          "Wheelchair-accessible car park",
+          "Wheelchair-accessible entrance"
+        ]
+      }
+    },
+    "qa": [],
+    "updates": [],
+    "review_topics": [],
+    "reviews_deep_count": 0,
+    "reviews_deep": [],
+    "error": null,
+    "signals": {
+      "property_protection": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "family_owned": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "veteran_owned": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "payment_transparency": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "warranty_licensing": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "emergency_fast": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "photo_online_estimates": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "commercial_hoa": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "insurance_help": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "owner_voice": {
+        "enabled": false,
+        "has_owner_description": false,
+        "owner_responses_count": 0,
+        "sample_responses": []
+      },
+      "meta": {
+        "established_year": null,
+        "years_in_business": null,
+        "payments_accepted": [],
+        "is_24_7": false,
+        "weekend_hours": false,
+        "has_social_profiles": false
+      }
+    }
+  },
+  {
+    "company_id": null,
+    "slug": "quench-water-store",
+    "name": "Quench Water Store",
+    "city": "Bakersfield",
+    "state": "CA",
+    "maps_url": "https://www.google.com/maps/place/Quench+Water+Store/data=!4m7!3m6!1s0x80ea41b1fcbcd1bd:0x6418365a470baf09!8m2!3d35.3344091!4d-119.076138!16s%2Fg%2F11fjbqlbp_!19sChIJvdG8_LFB6oARCa8LR1o2GGQ?authuser=0&hl=en&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+    "gm1_auth": true,
+    "enriched_at": "2026-12-08T12:53:18.994756+00:00",
+    "elapsed_sec": 4.5,
+    "primary_category": "Water purification company",
+    "address": "6645 Ming Ave, Bakersfield, CA 93309, United States",
+    "service_area": "",
+    "website": "",
+    "profiles": {},
+    "hours": {
+      "schedule": {
+        "Tuesday": "10 am–6 pm"
+      },
+      "raw": "",
+      "is_24_7": false,
+      "weekend_hours": false
+    },
+    "about": {
+      "owner_description": "",
+      "attributes": {
+        "Accessibility": [
+          "Wheelchair-accessible car park",
+          "Wheelchair-accessible entrance"
+        ]
+      }
+    },
+    "qa": [],
+    "updates": [],
+    "review_topics": [],
+    "reviews_deep_count": 0,
+    "reviews_deep": [],
+    "error": null,
+    "signals": {
+      "property_protection": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "family_owned": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "veteran_owned": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "payment_transparency": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "warranty_licensing": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "emergency_fast": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "photo_online_estimates": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "commercial_hoa": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "insurance_help": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "owner_voice": {
+        "enabled": false,
+        "has_owner_description": false,
+        "owner_responses_count": 0,
+        "sample_responses": []
+      },
+      "meta": {
+        "established_year": null,
+        "years_in_business": null,
+        "payments_accepted": [],
+        "is_24_7": false,
+        "weekend_hours": false,
+        "has_social_profiles": false
+      }
+    }
+  },
+  {
+    "company_id": null,
+    "slug": "aquatic-services",
+    "name": "Aquatic Services",
+    "city": "Wilmington",
+    "state": "DE",
+    "maps_url": "https://www.google.com/maps/place/Aquatic+Services/data=!4m7!3m6!1s0x89c6e35bc5ce0dc1:0xc7d0c1b405ae2367!8m2!3d39.7968005!4d-75.512247!16s%2Fg%2F1vyxkcfr!19sChIJwQ3OxVvjxokRZyOuBbTB0Mc?authuser=0&hl=en&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+    "gm1_auth": true,
+    "enriched_at": "2026-12-08T12:53:25.749477+00:00",
+    "elapsed_sec": 4.5,
+    "primary_category": "Store",
+    "address": "1805 Graywell Rd, Wilmington, DE 19803, United States",
+    "service_area": "",
+    "website": "",
+    "profiles": {},
+    "hours": {
+      "schedule": {
+        "Tuesday": "8:30 am–9 pm"
+      },
+      "raw": "",
+      "is_24_7": false,
+      "weekend_hours": false
+    },
+    "about": {
+      "owner_description": "",
+      "attributes": {
+        "Accessibility": [
+          "Wheelchair-accessible car park"
+        ]
+      }
+    },
+    "qa": [],
+    "updates": [],
+    "review_topics": [],
+    "reviews_deep_count": 0,
+    "reviews_deep": [],
+    "error": null,
+    "signals": {
+      "property_protection": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "family_owned": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "veteran_owned": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "payment_transparency": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "warranty_licensing": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "emergency_fast": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "photo_online_estimates": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "commercial_hoa": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "insurance_help": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "owner_voice": {
+        "enabled": false,
+        "has_owner_description": false,
+        "owner_responses_count": 0,
+        "sample_responses": []
+      },
+      "meta": {
+        "established_year": null,
+        "years_in_business": null,
+        "payments_accepted": [],
+        "is_24_7": false,
+        "weekend_hours": false,
+        "has_social_profiles": false
+      }
+    }
+  },
+  {
+    "company_id": null,
+    "slug": "neptune-water-treatment",
+    "name": "Neptune Water Treatment",
+    "city": "St. Petersburg",
+    "state": "FL",
+    "maps_url": "https://www.google.com/maps/place/Neptune+Water+Treatment/data=!4m7!3m6!1s0x88c2e3ea44a24ea9:0xd927a5554dff6535!8m2!3d27.7891045!4d-82.6660781!16s%2Fg%2F11gg6c_sgx!19sChIJqU6iROrjwogRNWX_TVWlJ9k?authuser=0&hl=en&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+    "gm1_auth": true,
+    "enriched_at": "2026-12-08T12:53:31.411906+00:00",
+    "elapsed_sec": 4.2,
+    "primary_category": "Water treatment supplier",
+    "address": "",
+    "service_area": "",
+    "website": "",
+    "profiles": {},
+    "hours": {
+      "schedule": {
+        "Tuesday": "9 am–5 pm"
+      },
+      "raw": "",
+      "is_24_7": false,
+      "weekend_hours": false
+    },
+    "about": {
+      "owner_description": "",
+      "attributes": {}
+    },
+    "qa": [],
+    "updates": [],
+    "review_topics": [],
+    "reviews_deep_count": 0,
+    "reviews_deep": [],
+    "error": null,
+    "signals": {
+      "property_protection": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "family_owned": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "veteran_owned": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "payment_transparency": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "warranty_licensing": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "emergency_fast": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "photo_online_estimates": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "commercial_hoa": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "insurance_help": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "owner_voice": {
+        "enabled": false,
+        "has_owner_description": false,
+        "owner_responses_count": 0,
+        "sample_responses": []
+      },
+      "meta": {
+        "established_year": null,
+        "years_in_business": null,
+        "payments_accepted": [],
+        "is_24_7": false,
+        "weekend_hours": false,
+        "has_social_profiles": false
+      }
+    }
+  },
+  {
+    "company_id": null,
+    "slug": "my-water-guy",
+    "name": "My Water Guy",
+    "city": "Cape Coral",
+    "state": "FL",
+    "maps_url": "https://www.google.com/maps/place/My+Water+Guy/data=!4m7!3m6!1s0x88db4193baf2d379:0xaeb1f4c0a50ed05f!8m2!3d26.6377338!4d-81.9377747!16s%2Fg%2F11h_f7z5jh!19sChIJedPyupNB24gRX9AOpcD0sa4?authuser=0&hl=en&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+    "gm1_auth": true,
+    "enriched_at": "2026-12-08T12:53:37.024551+00:00",
+    "elapsed_sec": 4.3,
+    "primary_category": "Water purification company",
+    "address": "1718 SE 8th St, Cape Coral, FL 33990, United States",
+    "service_area": "",
+    "website": "https://mywaterguyllc.wixsite.com/mysite",
+    "profiles": {},
+    "hours": {
+      "schedule": {
+        "Tuesday": "Open 24 hours"
+      },
+      "raw": "Open 24 hours",
+      "is_24_7": true,
+      "weekend_hours": false
+    },
+    "about": {
+      "owner_description": "",
+      "attributes": {
+        "Accessibility": [
+          "Wheelchair-accessible car park",
+          "Wheelchair-accessible entrance"
+        ]
+      }
+    },
+    "qa": [],
+    "updates": [],
+    "review_topics": [],
+    "reviews_deep_count": 0,
+    "reviews_deep": [],
+    "error": null,
+    "signals": {
+      "property_protection": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "family_owned": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "veteran_owned": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "payment_transparency": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "warranty_licensing": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "emergency_fast": {
+        "enabled": true,
+        "confidence_count": 2,
+        "sources": [
+          "gbp_hours_24_7"
+        ],
+        "evidence": []
+      },
+      "photo_online_estimates": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "commercial_hoa": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "insurance_help": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "owner_voice": {
+        "enabled": false,
+        "has_owner_description": false,
+        "owner_responses_count": 0,
+        "sample_responses": []
+      },
+      "meta": {
+        "established_year": null,
+        "years_in_business": null,
+        "payments_accepted": [],
+        "is_24_7": true,
+        "weekend_hours": false,
+        "has_social_profiles": false
+      }
+    }
+  },
+  {
+    "company_id": null,
+    "slug": "sirio-supplier",
+    "name": "Sirio Supplier",
+    "city": "Cape Coral",
+    "state": "FL",
+    "maps_url": "https://www.google.com/maps/place/Sirio+Supplier/data=!4m7!3m6!1s0x88db4763171c2349:0x207a1e1843fa12b3!8m2!3d26.5531074!4d-81.8704337!16s%2Fg%2F11lc9h3h00!19sChIJSSMcF2NH24gRsxL6QxgeeiA?authuser=0&hl=en&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+    "gm1_auth": true,
+    "enriched_at": "2026-12-08T12:53:42.929882+00:00",
+    "elapsed_sec": 4.5,
+    "primary_category": "Water purification company",
+    "address": "12955 S Cleveland Ave #178, Fort Myers, FL 33907, United States",
+    "service_area": "",
+    "website": "",
+    "profiles": {},
+    "hours": {
+      "schedule": {
+        "Tuesday": "8:30 am–6 pm"
+      },
+      "raw": "",
+      "is_24_7": false,
+      "weekend_hours": false
+    },
+    "about": {
+      "owner_description": "",
+      "attributes": {
+        "Accessibility": [
+          "Wheelchair-accessible car park",
+          "Wheelchair-accessible entrance"
+        ]
+      }
+    },
+    "qa": [],
+    "updates": [],
+    "review_topics": [],
+    "reviews_deep_count": 0,
+    "reviews_deep": [],
+    "error": null,
+    "signals": {
+      "property_protection": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "family_owned": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "veteran_owned": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "payment_transparency": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "warranty_licensing": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "emergency_fast": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "photo_online_estimates": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "commercial_hoa": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "insurance_help": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "owner_voice": {
+        "enabled": false,
+        "has_owner_description": false,
+        "owner_responses_count": 0,
+        "sample_responses": []
+      },
+      "meta": {
+        "established_year": null,
+        "years_in_business": null,
+        "payments_accepted": [],
+        "is_24_7": false,
+        "weekend_hours": false,
+        "has_social_profiles": false
+      }
+    }
+  },
+  {
+    "company_id": null,
+    "slug": "ecowater-systems-loves-park",
+    "name": "Ecowater Systems Loves Park",
+    "city": "Rockford",
+    "state": "IL",
+    "maps_url": "https://www.google.com/maps/place/Ecowater+Systems+Loves+Park/data=!4m7!3m6!1s0x8808bc21c90587ff:0xa3961c4631cb386a!8m2!3d42.3139572!4d-89.0377709!16s%2Fg%2F1tfz0pk4!19sChIJ_4cFySG8CIgRajjLMUYclqM?authuser=0&hl=en&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+    "gm1_auth": true,
+    "enriched_at": "2026-12-08T12:53:49.624504+00:00",
+    "elapsed_sec": 4.4,
+    "primary_category": "Water softening equipment supplier",
+    "address": "6206 Forest Hills Rd, Loves Park, IL 61111, United States",
+    "service_area": "",
+    "website": "http://www.ecowater-loves-park.com/",
+    "profiles": {},
+    "hours": {
+      "schedule": {
+        "Tuesday": "8 am–5 pm"
+      },
+      "raw": "",
+      "is_24_7": false,
+      "weekend_hours": false
+    },
+    "about": {
+      "owner_description": "",
+      "attributes": {
+        "Accessibility": [
+          "Wheelchair-accessible car park"
+        ]
+      }
+    },
+    "qa": [],
+    "updates": [],
+    "review_topics": [],
+    "reviews_deep_count": 0,
+    "reviews_deep": [],
+    "error": null,
+    "signals": {
+      "property_protection": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "family_owned": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "veteran_owned": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "payment_transparency": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "warranty_licensing": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "emergency_fast": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "photo_online_estimates": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "commercial_hoa": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "insurance_help": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "owner_voice": {
+        "enabled": false,
+        "has_owner_description": false,
+        "owner_responses_count": 0,
+        "sample_responses": []
+      },
+      "meta": {
+        "established_year": null,
+        "years_in_business": null,
+        "payments_accepted": [],
+        "is_24_7": false,
+        "weekend_hours": false,
+        "has_social_profiles": false
+      }
+    }
+  },
+  {
+    "company_id": null,
+    "slug": "western-mass-water-filtration",
+    "name": "Western Mass Water Filtration",
+    "city": "Boston",
+    "state": "MA",
+    "maps_url": "https://www.google.com/maps/place/Western+Mass+Water+Filtration/data=!4m7!3m6!1s0x89e6bf7bfaefd553:0x597edeabf83b1857!8m2!3d42.158944!4d-72.327447!16s%2Fg%2F11s7tzchyt!19sChIJU9Xv-nu_5okRVxg7-Kveflk?authuser=0&hl=en&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+    "gm1_auth": true,
+    "enriched_at": "2026-12-08T12:53:56.015212+00:00",
+    "elapsed_sec": 4.5,
+    "primary_category": "Water purification company",
+    "address": "1026 Park St, Palmer, MA 01069, United States",
+    "service_area": "",
+    "website": "https://www.facebook.com/profile.php?id=100085400092091",
+    "profiles": {
+      "facebook": "https://www.facebook.com/profile.php?id=100085400092091"
+    },
+    "hours": {
+      "schedule": {
+        "Tuesday": "7 am–8 pm"
+      },
+      "raw": "",
+      "is_24_7": false,
+      "weekend_hours": false
+    },
+    "about": {
+      "owner_description": "",
+      "attributes": {
+        "Accessibility": [
+          "Wheelchair-accessible car park"
+        ]
+      }
+    },
+    "qa": [],
+    "updates": [],
+    "review_topics": [],
+    "reviews_deep_count": 0,
+    "reviews_deep": [],
+    "error": null,
+    "signals": {
+      "property_protection": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "family_owned": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "veteran_owned": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "payment_transparency": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "warranty_licensing": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "emergency_fast": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "photo_online_estimates": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "commercial_hoa": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "insurance_help": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "owner_voice": {
+        "enabled": false,
+        "has_owner_description": false,
+        "owner_responses_count": 0,
+        "sample_responses": []
+      },
+      "meta": {
+        "established_year": null,
+        "years_in_business": null,
+        "payments_accepted": [],
+        "is_24_7": false,
+        "weekend_hours": false,
+        "has_social_profiles": true
+      }
+    }
+  },
+  {
+    "company_id": null,
+    "slug": "nh-water-solutions",
+    "name": "NH Water Solutions",
+    "city": "Manchester",
+    "state": "NH",
+    "maps_url": "https://www.google.com/maps/place/NH+Water+Solutions/data=!4m7!3m6!1s0x89e27be95a61f9f1:0x7d32469919924c9f!8m2!3d43.305229!4d-71.3003433!16s%2Fg%2F11q7gjw7f6!19sChIJ8flhWul74okRn0ySGZlGMn0?authuser=0&hl=en&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+    "gm1_auth": true,
+    "enriched_at": "2026-12-08T12:54:01.506616+00:00",
+    "elapsed_sec": 4.4,
+    "primary_category": "Water purification company",
+    "address": "190 Wildwood Dr, Pittsfield, NH 03263, United States",
+    "service_area": "",
+    "website": "",
+    "profiles": {},
+    "hours": {
+      "schedule": {
+        "Tuesday": "7 am–5 pm"
+      },
+      "raw": "",
+      "is_24_7": false,
+      "weekend_hours": false
+    },
+    "about": {
+      "owner_description": "",
+      "attributes": {
+        "Accessibility": [
+          "Wheelchair-accessible car park"
+        ]
+      }
+    },
+    "qa": [],
+    "updates": [],
+    "review_topics": [],
+    "reviews_deep_count": 0,
+    "reviews_deep": [],
+    "error": null,
+    "signals": {
+      "property_protection": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "family_owned": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "veteran_owned": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "payment_transparency": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "warranty_licensing": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "emergency_fast": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "photo_online_estimates": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "commercial_hoa": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "insurance_help": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "owner_voice": {
+        "enabled": false,
+        "has_owner_description": false,
+        "owner_responses_count": 0,
+        "sample_responses": []
+      },
+      "meta": {
+        "established_year": null,
+        "years_in_business": null,
+        "payments_accepted": [],
+        "is_24_7": false,
+        "weekend_hours": false,
+        "has_social_profiles": false
+      }
+    }
+  },
+  {
+    "company_id": null,
+    "slug": "h2-shield",
+    "name": "H2 Shield",
+    "city": "Long Island",
+    "state": "NY",
+    "maps_url": "https://www.google.com/maps/place/H2+Shield/data=!4m7!3m6!1s0xa11e88e1acf9cef:0x87dde89cd42e8e2f!8m2!3d40.915446!4d-72.7788421!16s%2Fg%2F11tj63tyfn!19sChIJ75zPGo7oEQoRL44u1Jzo3Yc?authuser=0&hl=en&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+    "gm1_auth": true,
+    "enriched_at": "2026-12-08T12:54:06.437428+00:00",
+    "elapsed_sec": 3.8,
+    "primary_category": "Water filter supplier",
+    "address": "",
+    "service_area": "",
+    "website": "http://www.h2shield.com/",
+    "profiles": {},
+    "hours": {
+      "schedule": {
+        "Tuesday": "8 am–8 pm"
+      },
+      "raw": "",
+      "is_24_7": false,
+      "weekend_hours": false
+    },
+    "about": {
+      "owner_description": "",
+      "attributes": {}
+    },
+    "qa": [],
+    "updates": [],
+    "review_topics": [],
+    "reviews_deep_count": 0,
+    "reviews_deep": [],
+    "error": null,
+    "signals": {
+      "property_protection": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "family_owned": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "veteran_owned": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "payment_transparency": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "warranty_licensing": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "emergency_fast": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "photo_online_estimates": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "commercial_hoa": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "insurance_help": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "owner_voice": {
+        "enabled": false,
+        "has_owner_description": false,
+        "owner_responses_count": 0,
+        "sample_responses": []
+      },
+      "meta": {
+        "established_year": null,
+        "years_in_business": null,
+        "payments_accepted": [],
+        "is_24_7": false,
+        "weekend_hours": false,
+        "has_social_profiles": false
+      }
+    }
+  },
+  {
+    "company_id": null,
+    "slug": "tws-well-service-water-systems",
+    "name": "TWS Well Service & Water Systems",
+    "city": "Wilmington",
+    "state": "NC",
+    "maps_url": "https://www.google.com/maps/place/TWS+Well+Service+%26+Water+Systems/data=!4m7!3m6!1s0x4d67e0451e5706a5:0xfbca9f6d3a74f99e!8m2!3d34.4734225!4d-77.9990355!16s%2Fg%2F11wvb1hd4z!19sChIJpQZXHkXgZ00Rnvl0Om2fyvs?authuser=0&hl=en&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+    "gm1_auth": true,
+    "enriched_at": "2026-12-08T12:54:12.047708+00:00",
+    "elapsed_sec": 4.4,
+    "primary_category": "Well drilling contractor",
+    "address": "",
+    "service_area": "",
+    "website": "",
+    "profiles": {},
+    "hours": {
+      "schedule": {
+        "Tuesday": "7 am–8 pm"
+      },
+      "raw": "",
+      "is_24_7": false,
+      "weekend_hours": false
+    },
+    "about": {
+      "owner_description": "",
+      "attributes": {}
+    },
+    "qa": [],
+    "updates": [],
+    "review_topics": [],
+    "reviews_deep_count": 0,
+    "reviews_deep": [],
+    "error": null,
+    "signals": {
+      "property_protection": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "family_owned": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "veteran_owned": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "payment_transparency": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "warranty_licensing": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "emergency_fast": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "photo_online_estimates": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "commercial_hoa": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "insurance_help": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "owner_voice": {
+        "enabled": false,
+        "has_owner_description": false,
+        "owner_responses_count": 0,
+        "sample_responses": []
+      },
+      "meta": {
+        "established_year": null,
+        "years_in_business": null,
+        "payments_accepted": [],
+        "is_24_7": false,
+        "weekend_hours": false,
+        "has_social_profiles": false
+      }
+    }
+  },
+  {
+    "company_id": null,
+    "slug": "muir-s-water-conditioning-inc",
+    "name": "Muir's Water Conditioning Inc.",
+    "city": "Dayton",
+    "state": "OH",
+    "maps_url": "https://www.google.com/maps/place/Muir%27s+Water+Conditioning+Inc./data=!4m7!3m6!1s0x88409dfbff921547:0x423e35598f3804e1!8m2!3d39.822266!4d-84.022076!16s%2Fg%2F1tf828jn!19sChIJRxWS__udQIgR4QQ4j1k1PkI?authuser=0&hl=en&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+    "gm1_auth": true,
+    "enriched_at": "2026-12-08T12:54:18.935351+00:00",
+    "elapsed_sec": 5.2,
+    "primary_category": "Water softening equipment supplier",
+    "address": "16 N Grand Ave, Fairborn, OH 45324, United States",
+    "service_area": "",
+    "website": "",
+    "profiles": {},
+    "hours": {
+      "schedule": {
+        "Tuesday": "9 am–5 pm"
+      },
+      "raw": "",
+      "is_24_7": false,
+      "weekend_hours": false
+    },
+    "about": {
+      "owner_description": "",
+      "attributes": {
+        "Accessibility": [
+          "Wheelchair-accessible car park",
+          "Wheelchair-accessible entrance"
+        ]
+      }
+    },
+    "qa": [],
+    "updates": [],
+    "review_topics": [],
+    "reviews_deep_count": 0,
+    "reviews_deep": [],
+    "error": null,
+    "signals": {
+      "property_protection": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "family_owned": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "veteran_owned": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "payment_transparency": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "warranty_licensing": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "emergency_fast": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "photo_online_estimates": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "commercial_hoa": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "insurance_help": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "owner_voice": {
+        "enabled": false,
+        "has_owner_description": false,
+        "owner_responses_count": 0,
+        "sample_responses": []
+      },
+      "meta": {
+        "established_year": null,
+        "years_in_business": null,
+        "payments_accepted": [],
+        "is_24_7": false,
+        "weekend_hours": false,
+        "has_social_profiles": false
+      }
+    }
+  },
+  {
+    "company_id": null,
+    "slug": "boweclean-water-filtration-company",
+    "name": "BoweClean Water Filtration Company",
+    "city": "Philadelphia",
+    "state": "PA",
+    "maps_url": "https://www.google.com/maps/place/BoweClean+Water+Filtration+Company/data=!4m7!3m6!1s0x89c6a3b535d66091:0xd2cdad1b0ff1058a!8m2!3d40.250603!4d-75.251591!16s%2Fg%2F11w3zx3nrt!19sChIJkWDWNbWjxokRigXxDxutzdI?authuser=0&hl=en&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+    "gm1_auth": true,
+    "enriched_at": "2026-12-08T12:54:26.691821+00:00",
+    "elapsed_sec": 5.5,
+    "primary_category": "Water purification company",
+    "address": "115 Applewood Ln, Lansdale, PA 19446, United States",
+    "service_area": "",
+    "website": "https://boweclean.wixsite.com/boweclean",
+    "profiles": {},
+    "hours": {
+      "schedule": {
+        "Tuesday": "7 am–7 pm"
+      },
+      "raw": "",
+      "is_24_7": false,
+      "weekend_hours": false
+    },
+    "about": {
+      "owner_description": "",
+      "attributes": {
+        "Accessibility": [
+          "Wheelchair-accessible car park"
+        ]
+      }
+    },
+    "qa": [],
+    "updates": [],
+    "review_topics": [],
+    "reviews_deep_count": 0,
+    "reviews_deep": [],
+    "error": null,
+    "signals": {
+      "property_protection": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "family_owned": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "veteran_owned": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "payment_transparency": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "warranty_licensing": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "emergency_fast": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "photo_online_estimates": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "commercial_hoa": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "insurance_help": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "owner_voice": {
+        "enabled": false,
+        "has_owner_description": false,
+        "owner_responses_count": 0,
+        "sample_responses": []
+      },
+      "meta": {
+        "established_year": null,
+        "years_in_business": null,
+        "payments_accepted": [],
+        "is_24_7": false,
+        "weekend_hours": false,
+        "has_social_profiles": false
+      }
+    }
+  },
+  {
+    "company_id": null,
+    "slug": "hague-quality-water-of-dfw",
+    "name": "Hague Quality Water of DFW",
+    "city": "Dallas",
+    "state": "TX",
+    "maps_url": "https://www.google.com/maps/place/Hague+Quality+Water+of+DFW/data=!4m7!3m6!1s0x864e8f9c97771d5d:0x24e51699add35873!8m2!3d32.6536645!4d-97.0051035!16s%2Fg%2F11nw5614tb!19sChIJXR13l5yPToYRc1jTrZkW5SQ?authuser=0&hl=en&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+    "gm1_auth": true,
+    "enriched_at": "2026-12-08T12:54:32.058859+00:00",
+    "elapsed_sec": 4.0,
+    "primary_category": "Water softening equipment supplier",
+    "address": "110 Cedar Dr, Grand Prairie, TX 75052, United States",
+    "service_area": "",
+    "website": "",
+    "profiles": {},
+    "hours": {
+      "schedule": {},
+      "raw": "",
+      "is_24_7": false,
+      "weekend_hours": false
+    },
+    "about": {
+      "owner_description": "",
+      "attributes": {}
+    },
+    "qa": [],
+    "updates": [],
+    "review_topics": [],
+    "reviews_deep_count": 0,
+    "reviews_deep": [],
+    "error": null,
+    "signals": {
+      "property_protection": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "family_owned": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "veteran_owned": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "payment_transparency": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "warranty_licensing": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "emergency_fast": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "photo_online_estimates": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "commercial_hoa": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "insurance_help": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "owner_voice": {
+        "enabled": false,
+        "has_owner_description": false,
+        "owner_responses_count": 0,
+        "sample_responses": []
+      },
+      "meta": {
+        "established_year": null,
+        "years_in_business": null,
+        "payments_accepted": [],
+        "is_24_7": false,
+        "weekend_hours": false,
+        "has_social_profiles": false
+      }
+    }
+  },
+  {
+    "company_id": null,
+    "slug": "h2o-pro-solutions",
+    "name": "H2O Pro Solutions",
+    "city": "Laramie",
+    "state": "WY",
+    "maps_url": "https://www.google.com/maps/place/H2O+Pro+Solutions/data=!4m7!3m6!1s0x4c0cb28d07fa31cf:0xc07762db4eb7906a!8m2!3d41.500624!4d-105.8662065!16s%2Fg%2F11ptppkwfn!19sChIJzzH6B42yDEwRapC3Tttid8A?authuser=0&hl=en&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+    "gm1_auth": true,
+    "enriched_at": "2026-12-08T12:54:39.124927+00:00",
+    "elapsed_sec": 4.7,
+    "primary_category": "Water purification company",
+    "address": "",
+    "service_area": "",
+    "website": "",
+    "profiles": {},
+    "hours": {
+      "schedule": {
+        "Tuesday": "8 am–5 pm"
+      },
+      "raw": "",
+      "is_24_7": false,
+      "weekend_hours": false
+    },
+    "about": {
+      "owner_description": "",
+      "attributes": {}
+    },
+    "qa": [],
+    "updates": [],
+    "review_topics": [],
+    "reviews_deep_count": 0,
+    "reviews_deep": [],
+    "error": null,
+    "signals": {
+      "property_protection": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "family_owned": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "veteran_owned": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "payment_transparency": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "warranty_licensing": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "emergency_fast": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "photo_online_estimates": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "commercial_hoa": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "insurance_help": {
+        "enabled": false,
+        "confidence_count": 0,
+        "sources": [],
+        "evidence": []
+      },
+      "owner_voice": {
+        "enabled": false,
+        "has_owner_description": false,
+        "owner_responses_count": 0,
+        "sample_responses": []
+      },
+      "meta": {
+        "established_year": null,
+        "years_in_business": null,
+        "payments_accepted": [],
+        "is_24_7": false,
+        "weekend_hours": false,
+        "has_social_profiles": false
+      }
+    }
+  }
+]

@@ -1,0 +1,17 @@
+.git
+.gitignore
+.venv
+venv
+env
+data
+chrome_profile
+__pycache__
+*.pyc
+*.pyo
+*.db
+*.db-shm
+*.db-wal
+*.log
+.DS_Store
+.env
+.env.*
