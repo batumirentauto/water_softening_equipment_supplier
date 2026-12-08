@@ -9,7 +9,7 @@ per phone number so nothing is ever lost across redeploys or candidate switches)
 
 Usage:
   python3 scripts/backup_calls.py
-  python3 scripts/backup_calls.py --url https://asphaltswalcoating-production.up.railway.app/api/calls
+  python3 scripts/backup_calls.py --url https://watersofteningequipmentsupplier-production.up.railway.app/api/calls
 """
 
 import argparse
@@ -24,7 +24,7 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
 BACKUPS_DIR = DATA_DIR / "backups"
 MASTER_FILE = DATA_DIR / "all_calls_master.json"
-DEFAULT_API_URL = "https://asphaltswalcoating-production.up.railway.app/api/calls"
+DEFAULT_API_URL = "https://watersofteningequipmentsupplier-production.up.railway.app/api/calls"
 
 
 def fetch_live_calls(url: str) -> Dict[str, Any]:
