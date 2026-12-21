@@ -42,6 +42,8 @@ SITE_PHOTOS_DIR = SITE_DATA_DIR / "photos"
 SITE_DIALERS_DIR = SITE_DATA_DIR / "dialers"
 CALL_LOG_PATH = ROOT_DIR / "data" / "water_softening_call_log.json"
 RADAR_LOG_PATH = ROOT_DIR / "data" / "water_softening_radar_log.json"
+PERSISTENT_CALLS_API_URL = os.getenv("PERSISTENT_CALLS_API_URL") or "https://zonus.co/api/dialer-calls"
+_REMOTE_HYDRATED = False
 
 TELEGRAM_TARGETS = [
     {
@@ -588,8 +590,75 @@ async def _send_telegram_message(text: str) -> List[Dict[str, Any]]:
     return results
 
 
+async def _hydrate_calls_from_remote(force: bool = False) -> bool:
+    """Pulls all persisted dialer calls from permanent Postgres (zonus.co) into local cache."""
+    global _REMOTE_HYDRATED
+    if _REMOTE_HYDRATED and not force:
+        return True
+    try:
+        async with aiohttp.ClientSession(timeout=aiohttp.ClientTimeout(total=10)) as session:
+            async with session.get(PERSISTENT_CALLS_API_URL) as resp:
+                if resp.status != 200:
+                    logger.warning(f"Remote Postgres hydrate HTTP {resp.status}")
+                    return False
+                payload = await resp.json(content_type=None)
+                remote_calls = payload.get("calls") or {}
+                if isinstance(remote_calls, dict) and remote_calls:
+                    batch = [v for v in remote_calls.values() if isinstance(v, dict)]
+                    upsert_dialer_calls_batch(batch)
+                    data = _read_call_log()
+                    _write_call_log(data)
+                _REMOTE_HYDRATED = True
+                logger.info(f"[POSTGRES SYNC] Hydrated {len(remote_calls)} persisted call(s) from zonus.co Postgres")
+                return True
+    except Exception as exc:
+        logger.warning(f"Remote Postgres hydrate failed: {exc}")
+        return False
+
+
+async def _persist_call_remote(rec: Dict[str, Any], record_event: bool = True) -> bool:
+    """Writes a single dialer call record to permanent Postgres (zonus.co)."""
+    try:
+        async with aiohttp.ClientSession(timeout=aiohttp.ClientTimeout(total=10)) as session:
+            async with session.post(
+                PERSISTENT_CALLS_API_URL,
+                json={"call": rec, "recordEvent": record_event},
+            ) as resp:
+                if resp.status == 200:
+                    body = await resp.json(content_type=None)
+                    return bool(body.get("ok"))
+                logger.warning(f"Remote Postgres persist HTTP {resp.status}")
+                return False
+    except Exception as exc:
+        logger.error(f"Remote Postgres persist error: {exc}")
+        return False
+
+
+async def _persist_calls_batch_remote(batch: List[Dict[str, Any]]) -> bool:
+    """Writes a batch of dialer call records to permanent Postgres (zonus.co)."""
+    if not batch:
+        return True
+    try:
+        async with aiohttp.ClientSession(timeout=aiohttp.ClientTimeout(total=12)) as session:
+            async with session.post(
+                PERSISTENT_CALLS_API_URL,
+                json={"calls": batch, "recordEvents": False},
+            ) as resp:
+                if resp.status == 200:
+                    body = await resp.json(content_type=None)
+                    return bool(body.get("ok"))
+                return False
+    except Exception as exc:
+        logger.warning(f"Remote Postgres batch persist error: {exc}")
+        return False
+
+
 async def handle_api_calls_get(request: web.Request) -> web.Response:
+    if not _REMOTE_HYDRATED:
+        await _hydrate_calls_from_remote()
     data = _read_call_log()
+    if _REMOTE_HYDRATED:
+        data["storageBackend"] = "PostgreSQL (zonus.co)"
     mgr = (request.query.get("manager") or "").strip().lower()
     if mgr:
         filtered = {k: v for k, v in data.get("calls", {}).items() if (v.get("manager") or "").lower() == mgr}
@@ -638,14 +707,18 @@ async def handle_api_calls_sync(request: web.Request) -> web.Response:
         })
 
     synced_count = upsert_dialer_calls_batch(batch)
+    remote_ok = await _persist_calls_batch_remote(batch)
+    if not _REMOTE_HYDRATED:
+        await _hydrate_calls_from_remote()
     data = _read_call_log()
     _write_call_log(data)
 
     filtered = {k: v for k, v in data.get("calls", {}).items() if (v.get("manager") or "").lower() == manager}
-    logger.info(f"[CALL SYNC] Candidate '{manager}': silently synced {synced_count} call(s) (total={len(filtered)})")
+    logger.info(f"[CALL SYNC] Candidate '{manager}': silently synced {synced_count} call(s) (total={len(filtered)}, pg={remote_ok})")
     return web.json_response({
         "ok": True,
         "synced": synced_count,
+        "persistedToPostgres": remote_ok,
         "calls": filtered,
         "managerStats": data.get("managerStats", {}).get(manager, {}),
         "candidateProgress": data.get("candidateProgress", {}).get(manager, {}),
@@ -672,8 +745,11 @@ async def handle_api_calls_post(request: web.Request) -> web.Response:
     slug = str(body.get("slug") or "").strip()
     zonus_url = str(body.get("zonusUrl") or (f"https://zonus.co/{slug}" if slug else "")).strip()
     note = str(body.get("note") or "").strip()
-    outgoing = str(body.get("outgoingNumber") or "+1 (585) 438-0111").strip()
+    outgoing = str(body.get("outgoingNumber") or ("+1 (567) 432-3200" if manager == "umar" else "+1 (585) 438-0111")).strip()
     is_test = bool(body.get("isTest", False))
+
+    if not _REMOTE_HYDRATED:
+        await _hydrate_calls_from_remote()
 
     data = _read_call_log()
     calls = data.setdefault("calls", {})
@@ -688,11 +764,14 @@ async def handle_api_calls_post(request: web.Request) -> web.Response:
         "slug": slug,
         "status": status,
         "note": note,
+        "outgoingNumber": outgoing,
         "updatedAt": datetime.now(timezone.utc).isoformat(),
     }
+    persisted_pg = False
     if not is_test:
         calls[phone_key] = rec_obj
         upsert_dialer_call(rec_obj)
+        persisted_pg = await _persist_call_remote(rec_obj, record_event=True)
 
     mgr_stats, candidate_progress = _compute_manager_stats_and_progress(calls)
     data["managerStats"] = mgr_stats
@@ -737,6 +816,7 @@ async def handle_api_calls_post(request: web.Request) -> web.Response:
         "ok": True,
         "telegramDelivered": delivered,
         "telegramResults": tg_results,
+        "persistedToPostgres": persisted_pg,
         "managerStats": ms,
     })
 
@@ -850,6 +930,7 @@ async def handle_contractor_ru_page(request: web.Request) -> web.Response:
 
 async def on_startup(app: web.Application):
     await asyncio.to_thread(init_db)
+    await _hydrate_calls_from_remote(force=True)
     runner: ScraperRunner = app["runner"]
     # Default AUTO_START to False when serving showcase pages so Railway stays fast & lightweight
     default_auto = not (SITE_PAGES_DIR / "index.html").is_file()
