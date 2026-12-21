@@ -66,10 +66,12 @@ OUTCOME_LABELS = {
 
 MANAGER_LABELS = {
     "pavel": "Павел (Multi-Niche • 50 лидов)",
+    "umar": "Умар (Геодезия + Пирсы + Грунты • 100 лидов)",
 }
 
 CANDIDATE_ASSIGNED_COUNTS = {
     "pavel": 50,
+    "umar": 100,
 }
 
 SAFE_SLUG_RE = re.compile(r"^[a-z0-9][a-z0-9\-]{0,80}$")
@@ -814,7 +816,7 @@ async def handle_dialer_index(request: web.Request) -> web.Response:
 
 async def handle_dialer_manager(request: web.Request) -> web.Response:
     mgr = (request.match_info.get("manager") or "").strip().lower()
-    if mgr not in ("pavel",):
+    if mgr not in ("pavel", "umar"):
         raise web.HTTPNotFound()
     target = SITE_DIALERS_DIR / f"{mgr}.html"
     if not target.is_file():
@@ -824,7 +826,7 @@ async def handle_dialer_manager(request: web.Request) -> web.Response:
 
 async def handle_contractor_page(request: web.Request) -> web.Response:
     slug = (request.match_info.get("slug") or "").strip().lower()
-    if slug in ("pavel",):
+    if slug in ("pavel", "umar"):
         target = SITE_DIALERS_DIR / f"{slug}.html"
         if target.is_file():
             return web.FileResponse(target, headers={"Cache-Control": "no-cache"})
