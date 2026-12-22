@@ -69,11 +69,13 @@ OUTCOME_LABELS = {
 MANAGER_LABELS = {
     "pavel": "Павел (Multi-Niche • 50 лидов)",
     "umar": "Умар (Геодезия + Пирсы + Грунты • 100 лидов)",
+    "andrey": "Андрей (Геодезия + Пирсы + Грунты • 50 лидов)",
 }
 
 CANDIDATE_ASSIGNED_COUNTS = {
     "pavel": 50,
     "umar": 100,
+    "andrey": 50,
 }
 
 SAFE_SLUG_RE = re.compile(r"^[a-z0-9][a-z0-9\-]{0,80}$")
@@ -745,7 +747,7 @@ async def handle_api_calls_post(request: web.Request) -> web.Response:
     slug = str(body.get("slug") or "").strip()
     zonus_url = str(body.get("zonusUrl") or (f"https://zonus.co/{slug}" if slug else "")).strip()
     note = str(body.get("note") or "").strip()
-    outgoing = str(body.get("outgoingNumber") or ("+1 (567) 432-3200" if manager == "umar" else "+1 (585) 438-0111")).strip()
+    outgoing = str(body.get("outgoingNumber") or ("+1 (567) 432-3200" if manager in ("umar", "andrey") else "+1 (585) 438-0111")).strip()
     is_test = bool(body.get("isTest", False))
 
     if not _REMOTE_HYDRATED:
@@ -896,7 +898,7 @@ async def handle_dialer_index(request: web.Request) -> web.Response:
 
 async def handle_dialer_manager(request: web.Request) -> web.Response:
     mgr = (request.match_info.get("manager") or "").strip().lower()
-    if mgr not in ("pavel", "umar"):
+    if mgr not in ("pavel", "umar", "andrey"):
         raise web.HTTPNotFound()
     target = SITE_DIALERS_DIR / f"{mgr}.html"
     if not target.is_file():
@@ -906,7 +908,7 @@ async def handle_dialer_manager(request: web.Request) -> web.Response:
 
 async def handle_contractor_page(request: web.Request) -> web.Response:
     slug = (request.match_info.get("slug") or "").strip().lower()
-    if slug in ("pavel", "umar"):
+    if slug in ("pavel", "umar", "andrey"):
         target = SITE_DIALERS_DIR / f"{slug}.html"
         if target.is_file():
             return web.FileResponse(target, headers={"Cache-Control": "no-cache"})
