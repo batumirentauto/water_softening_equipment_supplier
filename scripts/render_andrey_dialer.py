@@ -34,12 +34,12 @@ MANAGERS = [
         "nameEn": "Andrey",
         "nameRu": "Андрей",
         "icon": "👨‍💼",
-        "tzIana": "Asia/Tashkent",
-        "tzFlag": "🇺🇿",
-        "tzLabelRu": "По Ташкенту (UZT, UTC+5)",
-        "tzLabelEn": "Tashkent Time (UZT, UTC+5)",
-        "tzShortRu": "Ташкент",
-        "tzShortEn": "Tashkent",
+        "tzIana": "Asia/Almaty",
+        "tzFlag": "🇰🇿",
+        "tzLabelRu": "По Алматы (UTC+5)",
+        "tzLabelEn": "Almaty Time (UTC+5)",
+        "tzShortRu": "Алматы",
+        "tzShortEn": "Almaty",
     },
 ]
 
